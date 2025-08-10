@@ -1,0 +1,92 @@
+######################################
+# BUILD OUTPUTS
+######################################
+bin/
+obj/
+artifacts/
+
+######################################
+# USER-SPECIFIC FILES (Visual Studio)
+######################################
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+
+######################################
+# PUBLISH PROFILES
+######################################
+*.pubxml
+*.pubxml.user
+Properties/PublishProfiles/*.user
+PublishOutputs*.txt
+
+######################################
+# AUTO-GENERATED / TEMP FILES
+######################################
+*.g.*
+*.g.i.*
+*.baml
+*.pdb
+*.cache
+*.vspscc
+*.vssscc
+*_wpftmp.csproj*
+*_wpftmp.AssemblyInfo.cs
+*_wpftmp.GlobalUsings.g.cs
+*_wpftmp.GeneratedMSBuildEditorConfig.editorconfig
+*_wpftmp.assets.cache
+*_wpftmp.AssemblyInfoInputs.cache
+*_wpftmp.BuildWithSkipAnalyzers
+*_wpftmp.CoreCompileInputs.cache
+
+######################################
+# .NET & NUGET
+######################################
+project.lock.json
+project.fragment.lock.json
+project.assets.json
+project.nuget.cache
+*.nuget.props
+*.nuget.targets
+*.nupkg
+*.snupkg
+*.nupkg.metadata
+packages/
+
+######################################
+# IDE SETTINGS
+######################################
+.vs/
+.vscode/
+.idea/
+*.iml
+*.sln.iml
+
+######################################
+# SYSTEM-SPECIFIC
+######################################
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+######################################
+# LOGS / TEMP / BACKUPS
+######################################
+*.log
+*.tmp
+*.bak
+DEVELOPMENT-CHECKPOINT-*
+ISSUES-RESOLVED-*
+PRODUCTION-READY-SUMMARY.*
+*.md
+!README.md
+*.markdown
+
+######################################
+# COPILOT GENERATED (if any)
+######################################
+*copilot*

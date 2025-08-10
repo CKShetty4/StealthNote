@@ -1,0 +1,7 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    
+    <!-- System Theme - This will be dynamically merged with either Dark or Bright theme based on system settings -->
+    <!-- The actual theme switching logic will be handled in the code-behind -->
+    
+</ResourceDictionary>
